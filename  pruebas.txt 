@@ -1,0 +1,9 @@
+1. http://localhost:3000
+   Muestra la página principal o el mensaje definido para la ruta raíz (/).
+
+2. http://localhost:3000/saludo
+   Muestra un saludo enviado por el servidor, según lo programado en la ruta /saludo.
+
+3. http://localhost:3000/mensaje/juan
+   Muestra un mensaje personalizado utilizando el parámetro "juan" recibido en la URL. 
+El servidor toma ese valor y lo incluye en la respuesta.

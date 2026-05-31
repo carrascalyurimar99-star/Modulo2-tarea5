@@ -1,0 +1,10 @@
+Las APIs pueden ayudar a las comunidades a compartir información de manera rápida y 
+organizada. Gracias a ellas, diferentes aplicaciones y sistemas pueden intercambiar datos 
+automáticamente. Por ejemplo, los ciudadanos pueden enviar reportes sobre problemas 
+en su barrio mediante una aplicación móvil. La API recibe la información y la almacena en 
+una base de datos para su seguimiento. También puede enviar alertas sobre emergencias, 
+cortes de servicios o eventos importantes. Esto facilita que la información llegue a las 
+personas adecuadas en el momento oportuno. Además, permite mantener un registro 
+ordenado de los reportes realizados. Las APIs mejoran la comunicación entre la 
+comunidad, las organizaciones y las autoridades. De esta manera, contribuyen a una 
+participación ciudadana más eficiente y colaborativa.

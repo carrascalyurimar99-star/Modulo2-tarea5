@@ -1,0 +1,11 @@
+Qué hace esta ruta?
+La ruta recibe información enviada por un usuario mediante una solicitud POST. Después 
+de recibir el mensaje, el servidor responde con un objeto en formato JSON que contiene 
+dos datos: un estado que indica "Reporte recibido" y el mensaje enviado por el usuario.
+
+Para qué podría servir en una aplicación comunitaria?
+Esta ruta podría servir en una aplicación comunitaria para que los ciudadanos envíen 
+reportes sobre problemas de su barrio, como daños en las vías, fallas en el alumbrado 
+público, acumulación de basura o situaciones de seguridad. De esta manera, la aplicación 
+puede registrar la información y facilitar la comunicación entre la comunidad y las 
+entidades responsables.
